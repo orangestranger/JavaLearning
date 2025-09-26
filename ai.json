@@ -1,0 +1,4 @@
+DOCQA_THIRD_SERVICE_AI_NLU_PARSE_PAGE_TIMEOUT: "{\"pdf\": {\"base\": 650, \"gradient\": 350}}"
+
+
+DOCQA_THIRD_SERVICE_AI_NLU_PARSE_SIZE_TIMEOUT: "{\"pdf\": {\"base\": 650, \"gradient\": 350}, \"doc\": {\"base\": 650, \"gradient\": 350}, \"docx\": {\"base\": 650, \"gradient\": 350}, \"xls\": {\"base\": 650, \"gradient\": 350}, \"xlsx\": {\"base\": 650, \"gradient\": 350}, \"otl\": {\"base\": 650, \"gradient\": 350}, \"ppt\": {\"base\": 650, \"gradient\": 350}, \"pptx\": {\"base\": 650, \"gradient\": 350}, \"txt\": {\"base\": 650, \"gradient\": 350}}"
